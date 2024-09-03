@@ -12,3 +12,4 @@
   * [MacOS](macos-readme)
     * [Settings Guidance](macos-settingsguidance)
     * [Known Issues](macos-knownissues)
+* [FAQ](faq)
