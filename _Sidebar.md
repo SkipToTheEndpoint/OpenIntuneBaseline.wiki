@@ -13,3 +13,4 @@
     * [Settings Guidance](macos-settingsguidance)
     * [Known Issues](macos-knownissues)
 * [FAQ](faq)
+* [Contribute](contribute)
