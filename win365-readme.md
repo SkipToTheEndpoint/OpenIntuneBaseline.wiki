@@ -7,7 +7,7 @@ The baseline has been designed for, and tested on the following:
 * Windows 11 Enterprise 23H2 Gallery Image
 * W365 Provisioning Policy configuration:
     * License Type - Enterprise
-    * Join Type - Microsoft Entra Joine
+    * Join Type - Microsoft Entra Joined
     * Network - Microsoft Hosted Network
     * Use Microsoft Entra single sign-on - Yes
 
@@ -28,7 +28,7 @@ The baseline has been designed for, and tested on the following:
 Access to the W365 host has been tested using the Windows App via a client also running the Windows OIB.
 
 > [!NOTE]
-> The Windows 365 OIB is designed to work as **an addition** to the [Windows OIB](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki/win-readme). It is recommended to assign the W365 host all Windows OIB policies with the exception of:
+> The Windows 365 OIB is designed to work as **an addition** to the [Windows OIB](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/tree/main/WINDOWS). It is recommended to assign the W365 host all Windows OIB policies with the exception of:
 > * BitLocker
 > * Device Health Compliance Policy
 >
