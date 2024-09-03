@@ -1,4 +1,4 @@
-# OIB Menu
+# OIB Wiki Menu
 * [Home](home)
   * [Importing](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#importing-the-baseline)
   * [Versioning](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#versioning--repo-structure)
