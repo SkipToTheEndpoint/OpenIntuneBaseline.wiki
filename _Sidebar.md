@@ -1,8 +1,8 @@
 # OIB Menu
 * [Home](home)
-  * [Importing](importing)
-  * [Versioning](versioning)
-  * [Naming Convention](namingconvention)
+  * [Importing](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#importing-the-baseline)
+  * [Versioning](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#versioning--repo-structure)
+  * [Naming Convention](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#policy-naming-convention)
 * [Baselines](baselines)
   * [Windows](win-readme)
     * [Baseline Comparison](win-comparison)
