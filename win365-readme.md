@@ -28,7 +28,7 @@ The baseline has been designed for, and tested on the following:
 Access to the W365 host has been tested using the Windows App via a client also running the Windows OIB.
 
 > [!NOTE]
-> The Windows 365 OIB is designed to work as **an addition** to the [Windows OIB](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/tree/main/WINDOWS). It is recommended to assign the W365 host all Windows OIB policies with the exception of:
+> The Windows 365 OIB is designed to work as **an addition** to the [Windows OIB](../../tree/main/WINDOWS). It is recommended to assign the W365 host all Windows OIB policies with the exception of:
 > * BitLocker
 > * Device Health Compliance Policy
 >
@@ -60,6 +60,6 @@ The Windows 365 OIB has been created with the following Microsoft documentation 
 
 All policies are Settings Catalog and will show in Devices>Configuration Profiles.
 
-For a complete list of settings, please consult [SETTINGSOUTPUT](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/blob/main/WINDOWS365/SETTINGSOUTPUT.md).
+For a complete list of settings, please consult [SETTINGSOUTPUT](../../blob/main/WINDOWS365/SETTINGSOUTPUT.md).
 
 ---
