@@ -80,9 +80,9 @@ Each OS will have its own folder, with OS-specific files (readme, changelog, bas
 The current OIB versions are:
 | OS 	| Current Release 	| Change Log   |
 |---	|---	|---	
-| [Windows](/WINDOWS/README.md) 	| [v3.3](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v3.3) 	| [Windows Change Log](/WINDOWS/CHANGELOG.md) 	|
-| [Windows 365](/WINDOWS365/README.md) 	| [v1.0](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/win365-v1.0) 	| [Windows 365 Change Log](/WINDOWS365/CHANGELOG.md) 	|
-| [MacOS](/MACOS/README.md) 	| [v1.0](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/macos-v1.0) 	| [MacOS Change Log](/MACOS/CHANGELOG.md) 	|
+| [Windows](../WINDOWS/README.md) 	| [v3.3](../releases/tag/windows-v3.3) 	| [Windows Change Log](../WINDOWS/CHANGELOG.md) 	|
+| [Windows 365](../WINDOWS365/README.md) 	| [v1.0](../releases/tag/win365-v1.0) 	| [Windows 365 Change Log](../WINDOWS365/CHANGELOG.md) 	|
+| [MacOS](../MACOS/README.md) 	| [v1.0](../releases/tag/macos-v1.0) 	| [MacOS Change Log](../MACOS/CHANGELOG.md) 	|
 
 Please consult the README.md in each OS folder for more information.
 
@@ -96,4 +96,4 @@ Across the OIB, the following naming convention is used, seen below with some ex
 | Win365 | - | OIB | - | Device Security | - | D | - | Resource Redirection | - | v1.0 |
 | MacOS | - | OIB | - | Microsoft Edge | - | D | - | Security | - | v1.0 |
 
-Further information on the naming convention can be found in the [FAQ](/FAQ.md#why-do-policies-have-d-and-u-in-their-name).
+Further information on the naming convention can be found in the [FAQ](../FAQ.md#why-do-policies-have-d-and-u-in-their-name).
