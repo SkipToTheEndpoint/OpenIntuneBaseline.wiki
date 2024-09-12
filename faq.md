@@ -5,7 +5,7 @@
 
 The baseline has been developed to provide a balance between security and usability, as well as having gone through multiple iterations in live environments. Some settings have been adjusted because the reality is that they are not feasible in a production environment, or have been found to cause issues with usability or supportability.
 
-I have not documented the rationale for every setting discrepancy, but if you have a specific question please either raise an [issue](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues) or post in [discussions](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/discussions) and I will try to answer it.
+I have not documented the rationale for every setting discrepancy, but if you have a specific question please either raise an [issue](../../issues) or post in [discussions](../../discussions) and I will try to answer it.
 
 --- 
 
@@ -20,7 +20,7 @@ I _highly_ suggest you reach out to your vendor and make noise about this proble
 
 The baseline does not provide a 1:1 mapping against any single of the security frameworks, and is not intended to. It is a starting point for a secure device configuration, and should be used as such. Additional settings can be layered on top of the baseline to provide additional security, or to meet specific requirements.
 
-If you feel a setting should be included, please raise an [issue](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues) and I will review it.
+If you feel a setting should be included, please raise an [issue](../../issues) and I will review it.
 
 ---
 
@@ -28,7 +28,7 @@ If you feel a setting should be included, please raise an [issue](https://github
 
 Policies that have a (Device) or (User) suffix on them are configured at the respective areas of the registry (HKLM or HKCU). On a device with multiple users, the (Device) policies will be applied to all users, and as such the policy setting in HKLM will take precedence even if the user has something else configured.
 
-I have tried to make the baseline as functional as possible, including grouping policies into logical categories, so you should be able to easily identify which policy is causing the conflict. Sometimes policies have strange interactions with others, and this is not always obvious. If you are unable to resolve the conflict, please raise an [issue](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues) and I will try to assist.
+I have tried to make the baseline as functional as possible, including grouping policies into logical categories, so you should be able to easily identify which policy is causing the conflict. Sometimes policies have strange interactions with others, and this is not always obvious. If you are unable to resolve the conflict, please raise an [issue](../../issues) and I will try to assist.
 
 --- 
 
@@ -47,7 +47,7 @@ At a basic level, all policies are just adding or amending registry keys in exac
 
 > ### Why do policies have "D" and "U" in their name?
 
-All policies follow the same [naming convention](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/wiki#policy-naming-convention), and as such should be applied to Devices if the policy is denoted by **D**, or Users if denoted by **U**, however there are a several reasons for this: 
+All policies follow the same [naming convention](..), and as such should be applied to Devices if the policy is denoted by **D**, or Users if denoted by **U**, however there are a several reasons for this: 
 * Some policies are set to **User** to resolve specific issues, such as Credential/System/Device Guard and HVCI which require a reboot to apply. When these are applied to a device, they happen automatically causing a mid-Autopilot reboot between the Device and User ESP which while not a major issue, can cause confusion for end-users as it will require them to re-enter their credentials.
 * Extensibility & Manageability - You may want to have base Edge security settings applied to every device, but have multiple policies for Extensions based on user groups, or allow certain actions or behaviours on IT-owned devices. From experience it's a _lot_ easier to manage user groups for this. You also don't want to be in a position where policy is applied via a manually-managed device group. While this can be helpful for testing, the last thing you want is a device to be re-purposed but not removed from a group causing the incorrect security policies being applied.
 * Some policies just **_feel_** like they should be applied to a device, or vice-versa, such as BitLocker.
