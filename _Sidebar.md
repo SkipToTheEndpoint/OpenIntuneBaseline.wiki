@@ -12,5 +12,8 @@
   * [MacOS](macos-readme)
     * [Settings Guidance](macos-settingsguidance)
     * [Known Issues](macos-knownissues)
+* [Tips & Tricks](tipsntricks)
+  * [Entra Groups](entragroups)
+  * [Intune Filters](intunefilters)
 * [FAQ](faq)
 * [Contribute](contribute)
