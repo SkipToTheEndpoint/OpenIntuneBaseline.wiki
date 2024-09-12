@@ -13,7 +13,7 @@ OIB data has been presented from **direct feedback from community members** who 
 ## OpenIntuneBaseline
 ### Test Details
 * Baseline Version(s) Tested:
-    * [OpenIntuneBaseline - Windows v3.3](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v3.3)
+    * [OpenIntuneBaseline - Windows v3.3](../releases/tag/windows-v3.3)
 * Tested on:
     * Windows 11 Enterprise 23H2 - 2024.08 B Security Update
 
@@ -32,7 +32,7 @@ OIB data has been presented from **direct feedback from community members** who 
 * UAC allowed within the user session, able to use LAPS to diagnose or resolve issues.
 
 ### Policy Issues Seen:
-* Two transient policy error due to Defender Additional Configuration & Defender Tamper Protection ([documented here](/WINDOWS/KNOWNISSUES.md)) - Resolved after reboot.
+* Two transient policy error due to Defender Additional Configuration & Defender Tamper Protection ([documented here](../WINDOWS/KNOWNISSUES.md)) - Resolved after reboot.
 
 ### Security Issues Identified:
 * None
