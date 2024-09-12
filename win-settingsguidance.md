@@ -14,7 +14,7 @@ That being said, I _**highly**_ recommend reading the following MS article for m
 
 Windows Autopatch, included with M365 E3/F3 licensing massively simplifies the management of updates, as well as providing enhanced reporting. I would strongly suggest using this service if you have access to it.
 
-The following settings are what I would reccommend for a standard, flat organisation. If you have a more complex structure, you may need to adjust settings or groups to suit your individual needs.
+The following settings are what I would recommend for a standard, flat organisation. If you have a more complex structure, you may need to adjust settings or groups to suit your individual needs.
 
 |    **Deployment Ring**    	|   **Group**   	| **Deferral Period** 	| **Deadline** 	| **Grace Period** 	|
 |:-------------------------:	|:-------------:	|:-------------------:	|:------------:	|:----------------:	|
@@ -48,7 +48,7 @@ All three rings share the following settings:
 * Servicing channel - General Availability channel
 
 **User experience settings**
-* Automatic update behavior - Reset to default (thus utilises Intelligent Active Hours)
+* Automatic update behaviour - Reset to default (thus utilises Intelligent Active Hours)
 * Restart checks - Allow
 * Option to pause Windows updates - Disable
 * Option to check for Windows updates - Enable
@@ -60,7 +60,7 @@ All three rings share the following settings:
 #### Pilot
 Purpose: Designed to act as a first line of defence against potential issues with updates. This is usually IT staff and early adopters, though be aware they generally have a higher tolerance for issues than the average user. Aim to include 1-5% of total devices in this ring.
 
-Behaviour: Devices in this ring recieve updates immediately after release with 1 day grace period before a forced reboot.
+Behaviour: Devices in this ring receive updates immediately after release with 1 day grace period before a forced reboot.
 
 Assignments:
 * Include: Manually-assigned group of either users OR devices.
